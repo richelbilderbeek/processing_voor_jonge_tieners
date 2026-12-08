@@ -1,6 +1,6 @@
-**Als je nog geen GitHub account hebt, doe dan eerst [deze les](GitHub.md)**
+**Als je nog geen GitHub account hebt, doe dan eerst deze les**
 
-**Als je nog geen GitHub Page hebt, doe dan eerst [deze les](GitHubPages.md)**
+**Als je nog geen GitHub Page hebt, doe dan eerst deze les**
 
 #Processing.js
 Processing.js is een JavaScript wat een Processing sketch op een webpagina kan runnen. Deze les gaan we een Processing sketch op onze GitHub Page zetten.

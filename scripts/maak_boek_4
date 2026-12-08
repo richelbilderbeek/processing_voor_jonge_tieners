@@ -13,12 +13,12 @@ if [ ! -d $build_folder ]; then
   exit 1
 fi
 
-cp ../hoofdstukken/Voorwoord/*.* $build_folder    ; mv $build_folder/README.md $build_folder/README_00.md
-cp ../hoofdstukken/FullScreen/*.* $build_folder   ; mv $build_folder/README.md $build_folder/README_01.md
-cp ../hoofdstukken/PImage/*.* $build_folder       ; mv $build_folder/README.md $build_folder/README_02.md
-cp ../hoofdstukken/Zwaartekracht/*.* $build_folder; mv $build_folder/README.md $build_folder/README_03.md
-cp ../hoofdstukken/Arrays1/*.* $build_folder      ; mv $build_folder/README.md $build_folder/README_04.md
-cp ../hoofdstukken/Arrays2/*.* $build_folder      ; mv $build_folder/README.md $build_folder/README_05.md
+cp ../docs/hoofdstukken/Voorwoord/*.* $build_folder    ; mv $build_folder/README.md $build_folder/README_00.md
+cp ../docs/hoofdstukken/FullScreen/*.* $build_folder   ; mv $build_folder/README.md $build_folder/README_01.md
+cp ../docs/hoofdstukken/PImage/*.* $build_folder       ; mv $build_folder/README.md $build_folder/README_02.md
+cp ../docs/hoofdstukken/Zwaartekracht/*.* $build_folder; mv $build_folder/README.md $build_folder/README_03.md
+cp ../docs/hoofdstukken/Arrays1/*.* $build_folder      ; mv $build_folder/README.md $build_folder/README_04.md
+cp ../docs/hoofdstukken/Arrays2/*.* $build_folder      ; mv $build_folder/README.md $build_folder/README_05.md
 
 cd $build_folder
 
@@ -30,9 +30,9 @@ cat README_04.md >> README.md; echo " " >> README.md; echo "\pagebreak" >> READM
 cat README_05.md >> README.md; echo " " >> README.md; echo "\pagebreak" >> README.md; echo " " >> README.md
 
 pandoc README.md -o Boek_4.pdf --toc --toc-depth=1 --highlight-style=tango -V geometry:margin=0.5in
-mv Boek_4.pdf ../../boeken/Boek_4_zonder_voorpagina.pdf
+mv Boek_4.pdf ../../docs/boeken/Boek_4_zonder_voorpagina.pdf
 
-cd ../../boeken
+cd ../../docs/boeken
 pdfunite Boek_voorpagina_4.pdf Boek_4_zonder_voorpagina.pdf Boek_4.pdf
 
 # Make booklet

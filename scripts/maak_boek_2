@@ -12,10 +12,10 @@ if [ ! -d $build_folder ]; then
   exit 1
 fi
 
-cp ../hoofdstukken/Voorwoord/*.* $build_folder          ; mv $build_folder/README.md $build_folder/README_00.md
-cp ../hoofdstukken/LineStroke/*.* $build_folder         ; mv $build_folder/README.md $build_folder/README_01.md
-cp ../hoofdstukken/BalEeuwigNaarRechts/*.* $build_folder; mv $build_folder/README.md $build_folder/README_02.md
-cp ../hoofdstukken/RectFill/*.* $build_folder           ; mv $build_folder/README.md $build_folder/README_03.md
+cp ../docs/hoofdstukken/Voorwoord/*.* $build_folder          ; mv $build_folder/README.md $build_folder/README_00.md
+cp ../docs/hoofdstukken/LineStroke/*.* $build_folder         ; mv $build_folder/README.md $build_folder/README_01.md
+cp ../docs/hoofdstukken/BalEeuwigNaarRechts/*.* $build_folder; mv $build_folder/README.md $build_folder/README_02.md
+cp ../docs/hoofdstukken/RectFill/*.* $build_folder           ; mv $build_folder/README.md $build_folder/README_03.md
 
 cd $build_folder
 
@@ -25,9 +25,9 @@ cat README_02.md >> README.md; echo " " >> README.md; echo "\pagebreak" >> READM
 cat README_03.md >> README.md; echo " " >> README.md; echo "\pagebreak" >> README.md; echo " " >> README.md
 
 pandoc README.md -o Boek_2.pdf --toc --toc-depth=1 --highlight-style=tango -V geometry:margin=0.5in
-mv Boek_2.pdf ../../boeken/Boek_2_zonder_voorpagina.pdf
+mv Boek_2.pdf ../../docs/boeken/Boek_2_zonder_voorpagina.pdf
 
-cd ../../boeken
+cd ../../docs/boeken
 pdfunite Boek_voorpagina_2.pdf Boek_2_zonder_voorpagina.pdf Boek_2.pdf
 
 # Make booklet

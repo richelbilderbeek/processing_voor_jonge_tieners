@@ -8,10 +8,10 @@ Dit zijn de Processing lessen
 ## Processing
 
  * Processing installeren [YouTube](https://youtu.be/iUIJjxgKBk8) [ogv](http://richelbilderbeek.nl/processing_installeren.ogv)
- * [Processing opstarten op cursus laptop](./ProcessingOpstartenOpCursusLaptop/README.md)
- * [Processing installeren op Linux](./ProcessingInstallerenOpLinux/README.md)
- * [Processing installeren op Windows](./ProcessingInstallerenOpWindows/README.md)
- * [Opslaan en laden](./OpslaanEnLaden/README.md)
+ * Processing opstarten op cursus laptop
+ * Processing installeren op Linux
+ * Processing installeren op Windows
+ * Opslaan en laden
 
 ### Leskaart 1: Graphics
 
@@ -75,9 +75,9 @@ Hfd|Omschrijving
 36 |[Functies les 3: Poten](./FunctiesPoten/README.md)
 37 |Functies les 4
 .  | **Boek 9**
-29 |[Muis les 1: Positie](./MuisPositie/README.md)
-30 |[Muis les 2: Positie](./MuisPositie/README.md)
-31 |[Muis les 3: Knoppen](./MuisKnoppen/README.md)
+29 |Muis les 1: Positie
+30 |Muis les 2: Positie
+31 |Muis les 3: Knoppen
 32 |[Muis les 4: Scrollen](./MuisScroll/README.md)
 
 ### Ongesorteerd
@@ -87,8 +87,8 @@ Hfd|Omschrijving
  ? |[Scrollen: Zelda](./Scrollen/README.md)
  ? |[Rotate: Contra 3](./Rotate/README.md)
  ? |[Flappy Bird](./FlappyBird/README.md)
- ? |[GitHub account aanmaken](./GitHub/README.md)
- ? |[GitHub repository maken](./GitHubPages/README.md)
+ ? |GitHub account aanmaken
+ ? |GitHub repository maken
  ? |Code op je GitHub zetten
  ? |for loops 1: geheel getal dat telt van 0 tot een waarde
  ? |for loops les 2: andere soorten for-loops, continue, break

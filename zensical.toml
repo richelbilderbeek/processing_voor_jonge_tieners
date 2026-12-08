@@ -1,0 +1,116 @@
+# Configuration of the Zensical website
+# See https://zensical.org/docs/setup/basics/
+[project]
+site_name = "Processing voor jonge tieners"
+site_url = "https://richelbilderbeek.github.io/processing_voor_jonge_tieners/"
+repo_url = "https://github.com/richelbilderbeek/processing_voor_jonge_tieners"
+edit_uri = "blob/master/docs/"
+
+nav = [
+  { "Welkom" = "index.md" },
+  { "Hoofdstukken" = [
+      { "Overzicht" = "hoofdstukken/README.md" },
+      "hoofdstukken/3D1/README.md",
+      "hoofdstukken/3D2/README.md",
+      "hoofdstukken/3D3/README.md",
+      "hoofdstukken/3D4/README.md",
+      "hoofdstukken/Arrays1/README.md",
+      "hoofdstukken/Arrays2/README.md",
+      "hoofdstukken/BalDieHorizontaalStuitert/README.md",
+      "hoofdstukken/BalDieSchuinStuitert/README.md",
+      "hoofdstukken/BalEeuwigNaarRechts/README.md",
+      "hoofdstukken/BalNaarRechts/README.md",
+      "hoofdstukken/CirkelsBotsen/README.md",
+      "hoofdstukken/EenMooiProgramma/README.md",
+      "hoofdstukken/EllipseBackground/README.md",
+      "hoofdstukken/FlappyBird/README.md",
+      "hoofdstukken/FullScreen/README.md",
+      "hoofdstukken/FunctiesPoten/README.md",
+      "hoofdstukken/FunctiesSchaapkleur/README.md",
+      "hoofdstukken/FunctiesTekening/README.md",
+      "hoofdstukken/LineStroke/README.md",
+      "hoofdstukken/Minim0/README.md",
+      "hoofdstukken/Minim1/README.md",
+      "hoofdstukken/Muis1/README.md",
+      "hoofdstukken/MuisBinnenCirkel/README.md",
+      "hoofdstukken/MuisBinnenVierkant/README.md",
+      "hoofdstukken/MuisKnop/README.md",
+      "hoofdstukken/MuisScroll/README.md",
+      "hoofdstukken/PImage/README.md",
+      "hoofdstukken/PointRandom/README.md",
+      "hoofdstukken/ProcessingJS/README.md",
+      "hoofdstukken/RectFill/README.md",
+      "hoofdstukken/Rotate/README.md",
+      "hoofdstukken/Scrollen/README.md",
+      "hoofdstukken/SinusEnCosinus1/README.md",
+      "hoofdstukken/SinusEnCosinus2/README.md",
+      "hoofdstukken/SinusEnCosinus3/README.md",
+      "hoofdstukken/SinusEnCosinus4/README.md",
+      "hoofdstukken/Text/README.md",
+      "hoofdstukken/Toetsenbord1/README.md",
+      "hoofdstukken/Toetsenbord2/README.md",
+      "hoofdstukken/Toetsenbord3/README.md",
+      "hoofdstukken/Toetsenbord4/README.md",
+      "hoofdstukken/VierkantenBotsen/README.md",
+      "hoofdstukken/Voorwoord/README.md",
+      "hoofdstukken/WidthHeight/README.md",
+      "hoofdstukken/Zwaartekracht/README.md"
+  ]},
+  { "Boeken" = "boeken/README.md" },
+  { "Veelgestelde vragen" = "faq.md" }
+]
+
+[project.theme]
+language = "nl"
+
+features = [
+  "toc.integrate",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.sections",
+  "navigation.path",
+  "navigation.footer",
+  "navigation.expand",
+  "search.share",
+  "search.suggest",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.action.edit",
+  "content.action.view"
+]
+
+[project.theme.font]
+text = "Lato"
+code = "JetBrains Mono"
+
+[project.theme.palette]
+primary = "indigo"
+
+[project.markdown_extensions.toc]
+toc_depth = 2
+permalink = true
+permalink_title = "Anchor link to this section for reference"
+
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.highlight]
+anchor_linenums = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" }
+]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
+[project.markdown_extensions.pymdownx.tasklist]
+custom_checkbox = true
